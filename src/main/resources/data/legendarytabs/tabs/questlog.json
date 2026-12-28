@@ -1,0 +1,13 @@
+{
+  "id": "questlog",
+  "enabled": true,
+  "icon": { "type": "texture", "texture": "questlogtabs:textures/gui/questlog.png", "u": 0, "v": 0 },
+  "screen_open_action": { "type": "reflection", "class_name": "kuroneko.questlogtabs.QuestlogTabs", "method_name": "open", "static": true, "close_screen_first": false },
+  "tooltip": "tooltip.questlogtabs.questlog",
+  "required_mods": ["questlog", "questlogtabs"],
+  "target_screen_class": "org.infernalstudios.questlog.client.gui.screen.QuestlogScreen",
+  "show_tabs_on_screen": true,
+  "screen_sizes": {
+    "org.infernalstudios.questlog.client.gui.screen.QuestlogScreen": { "width": 275, "height": 164, "priority": 20, "button_skin": "questlogtabs:textures/gui/tabs.png" }
+  }
+}
